@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TEMPLATE direkonstruksi dari daftar key/kelas di settings.xml asli.
+     Urutan/atribut mungkin berbeda; cocokkan dengan reference/original_settings.axml.xml.
+     Tambahkan string resource sesuai (title/summary), atau biarkan hardcode. -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="Appearance">
+        <Preference android:key="gm_app_icon" android:title="App icon"/>
+        <SwitchPreference android:key="gm_material_you" android:defaultValue="true" android:title="Material You"/>
+        <SwitchPreference android:key="gm_splash_aurora" android:defaultValue="true" android:title="Animated splash"/>
+        <com.fnmods.gm.GmSplashStylePreference android:key="gm_splash_style" android:title="Splash style"/>
+        <com.fnmods.gm.GmSplashColorPreference android:key="gm_splash_color_pref" android:title="Splash color"/>
+        <Preference android:key="gm_splash_icon" android:title="Splash icon"/>
+        <com.fnmods.gm.GmWaveLevelPreference android:key="gm_splash_icon_scale" android:title="Splash icon scale"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Wave header">
+        <com.fnmods.gm.GmWavePreviewPreference android:key="gm_wave_preview"/>
+        <SwitchPreference android:key="gm_wave_default" android:defaultValue="false" android:title="Default wave"/>
+        <SwitchPreference android:key="gm_wave_you" android:defaultValue="false" android:title="Wave You"/>
+        <com.fnmods.gm.GmWaveSeekPreference android:key="gm_wave_style" android:title="Wave style"/>
+        <com.fnmods.gm.GmWaveLevelPreference android:key="gm_wave_level" android:title="Wave level"/>
+        <com.fnmods.gm.GmWaveColorPreference android:key="gm_wave_color" android:title="Wave color"/>
+        <com.fnmods.gm.GmWaveSeekPreference android:key="gm_wave_speed" android:title="Wave speed"/>
+        <com.fnmods.gm.GmWaveSeekPreference android:key="gm_wave_count" android:title="Wave count"/>
+        <com.fnmods.gm.GmWaveSeekPreference android:key="gm_header_height" android:title="Header height"/>
+    </PreferenceCategory>
+</PreferenceScreen>

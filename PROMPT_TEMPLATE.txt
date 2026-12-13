@@ -1,0 +1,7 @@
+Kamu adalah ahli modding APK (apktool/smali). Tugas: integrasikan "Aurora UI Kit" (folder AuroraUIKit, baca INTEGRATION.md dulu) ke APK target saya.
+
+Target: <nama/paket APK>, hasil decompile apktool ada di <path>.
+Level yang saya mau: <1 splash saja | 2 komponen manual | 3 skin otomatis>.
+Activity utama: <nama kelas>. Activity splash: <buat baru / pakai yang ada>.
+Elemen yang mau dipasang: <splash / header gelombang+jam / kartu neumorphic / progress bergelombang / halaman pengaturan>.
+Aturan: jangan timpa kelas yang sudah ada di target, tangani semua titik kopling di INTEGRATION.md §4, jelaskan setiap perubahan smali, dan beri perintah build + sign.
